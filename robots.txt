@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://essalty0719-collab.github.io/9goous/sitemap.xml
